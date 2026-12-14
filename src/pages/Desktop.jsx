@@ -1,9 +1,11 @@
+import Dock from "../components/dock/Dock";
+
 const Desktop = () => {
   return (
-    <div>
-      
-    </div>
-  )
-}
+    <section className="desktop">
+      <Dock />
+    </section>
+  );
+};
 
-export default Desktop
+export default Desktop;

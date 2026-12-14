@@ -1,10 +1,10 @@
-import Desktop from "./pages/desktop";
+import Desktop from "./pages/Desktop";
 
 const App = () => {
   return (
-    <div>
+    <main className="shell">
       <Desktop />
-    </div>
+    </main>
   );
 };
 

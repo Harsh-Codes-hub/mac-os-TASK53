@@ -15,7 +15,14 @@ body {
   background-color: #111;
 }
 
-.desktop {
+.shell, .desktop {
   height: 100%;
   width: 100%;
+}
+
+.desktop {
+  background-image: url("/images/mac-wallpaper.jpg");
+  background-size: cover;
+  background-position: center;
+  position: relative;
 }
