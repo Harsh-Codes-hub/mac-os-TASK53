@@ -1,8 +1,10 @@
-import Dock from "../components/dock/Dock";
+import Dock from "../components/Dock";
+import Nav from "../components/Nav";
 
 const Desktop = () => {
   return (
     <section className="desktop">
+      <Nav />
       <Dock />
     </section>
   );

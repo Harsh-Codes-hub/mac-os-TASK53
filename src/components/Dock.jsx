@@ -1,5 +1,5 @@
 import "./dock.scss"
-import { dockItemData } from "../../data/dockItemData"
+import { dockItemData } from "../data/dockItemData"
 import DockItem from "./DockItem"
 
 const Dock = () => {
