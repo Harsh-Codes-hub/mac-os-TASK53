@@ -1,7 +1,7 @@
 import { Rnd } from "react-rnd";
 import "./window.scss";
 
-const MacWindow = () => {
+const MacWindow = ({children}) => {
   return (
     <Rnd>
       <article className="window">
@@ -13,7 +13,9 @@ const MacWindow = () => {
           </div>
           <div className="title"><p>Harsh -zzh</p></div>
         </div>
-        <div className="window-content"></div>
+        <div className="main-content">
+          {children}
+        </div>
       </article>
     </Rnd>
   );
