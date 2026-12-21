@@ -1,0 +1,311 @@
+/**
+ * @file: profile.config.ts
+ * @author: Frag (Frag3098)
+ * @brand: Frag.vved
+ * @studio: Rift of Fables
+ * @summary: Developer, creator, and aspiring indie game developer.
+ */
+
+// --------------------------------------------------
+// 1. CORE IDENTITY & TECH STACK
+// --------------------------------------------------
+
+const PROFILE = {
+  name: "Frag",
+  aliases: ["Frag3098", "Frag the Architect"],
+  role: "Full-Stack Developer in Progress",
+  location: "India",
+  availability: "Open to Learning & Collaboration",
+
+  interests: [
+    "Full-Stack Development",
+    "Indie Game Development",
+    "Creative Direction",
+    "Screenwriting",
+    "Digital Art"
+  ]
+};
+
+const TECH_STACK = {
+  frontend: [
+    "HTML5",
+    "CSS3 / SCSS",
+    "JavaScript",
+    "React.js",
+    "TailwindCSS"
+  ],
+
+  backend: [
+    "Node.js",
+    "REST APIs",
+    "Axios",
+    "LocalStorage"
+  ],
+
+  gameDevelopment: [
+    "Godot Engine",
+    "GDScript",
+    "Game Design",
+    "Worldbuilding"
+  ],
+
+  creativeTools: [
+    "Affinity",
+    "Inkscape",
+    "Krita",
+    "Blender",
+    "DaVinci Resolve",
+    "Cavalry",
+    "Penpot"
+  ],
+
+  environment: [
+    "Git",
+    "GitHub",
+    "VS Code",
+    "Linux",
+    "Windows",
+    "Vite",
+    "npm"
+  ]
+};
+
+// --------------------------------------------------
+// 2. DEVELOPMENT JOURNEY
+// --------------------------------------------------
+
+class DeveloperJourney {
+
+  public currentFocus = {
+    primary: "Full-Stack Web Development",
+    secondary: "Godot Game Development",
+    creative: "Art, Design & Storytelling"
+  };
+
+  public learningPath = [
+    "HTML / CSS / SCSS",
+    "JavaScript Fundamentals",
+    "Advanced JavaScript",
+    "React.js",
+    "Node.js",
+    "Backend Development",
+    "Database Management",
+    "Godot Engine"
+  ];
+
+  public dailyCommitments = {
+    fullStack: "2-3 Hours",
+    godot: "1.5-2 Hours",
+    artAndDesign: "45-60 Minutes",
+    workout: "30 Minutes"
+  };
+}
+
+// --------------------------------------------------
+// 3. PROJECT PORTFOLIO
+// --------------------------------------------------
+
+interface Project {
+  name: string;
+  technology: string[];
+  status: string;
+}
+
+const PROJECTS: Project[] = [
+
+  {
+    name: "Windows Desktop Mimic",
+    technology: ["JavaScript", "SCSS", "LocalStorage"],
+    status: "Completed"
+  },
+
+  {
+    name: "Weatherly",
+    technology: ["HTML", "SCSS", "JavaScript", "Weather API"],
+    status: "Completed"
+  },
+
+  {
+    name: "Productivity Dashboard",
+    technology: ["JavaScript", "SCSS", "APIs"],
+    status: "Completed"
+  },
+
+  {
+    name: "Profile Card Variant Showcase",
+    technology: ["React", "TailwindCSS"],
+    status: "Version 1 Completed"
+  },
+
+  {
+    name: "Contact List Application",
+    technology: ["React", "LocalStorage"],
+    status: "Developed"
+  },
+
+  {
+    name: "E-Commerce Application",
+    technology: ["React", "Vite", "Axios", "Fake Store API"],
+    status: "Version 1 - Product Browsing Foundation"
+  }
+];
+
+// --------------------------------------------------
+// 4. CREATIVE VENTURES
+// --------------------------------------------------
+
+class CreativeVentures {
+
+  public brand = {
+    name: "Frag.vved",
+    pillars: ["BUILD", "WORLDS", "CREATE", "LEARN"]
+  };
+
+  public creativeStudio = {
+    name: "Rift of Fables",
+    handle: "@wearefabulists",
+    focus: [
+      "Cinematic Storytelling",
+      "Poetry",
+      "Video Production",
+      "Visual Design",
+      "Creative Experiments"
+    ]
+  };
+
+  public productionTools = [
+    "DaVinci Resolve",
+    "Cavalry",
+    "Affinity",
+    "Inkscape"
+  ];
+
+  public storytelling = [
+    "Screenwriting",
+    "Worldbuilding",
+    "Character Development",
+    "Game Narrative Design"
+  ];
+}
+
+// --------------------------------------------------
+// 5. GAME DEVELOPMENT & WORLD BUILDING
+// --------------------------------------------------
+
+const GAME_DEVELOPMENT = {
+
+  engine: "Godot",
+
+  interests: [
+    "Action Games",
+    "Soulslike",
+    "Roguelike",
+    "Story-Driven Games",
+    "Lore-Heavy Worlds"
+  ],
+
+  inspirations: [
+    "Sekiro",
+    "Elden Ring",
+    "Devil May Cry",
+    "Castlevania",
+    "Hollow Knight",
+    "Dead Cells"
+  ],
+
+  conceptsInDevelopment: [
+    "Timy and Friends",
+    "Monster Mania",
+    "Battle For Tekken: Power Unleashed"
+  ]
+};
+
+// --------------------------------------------------
+// 6. HARDWARE & WORK ENVIRONMENT
+// --------------------------------------------------
+
+const WORKSTATION = {
+  laptop: "ASUS TUF A15",
+
+  processor: "AMD Ryzen 7 8845HS",
+  graphics: "NVIDIA RTX 4060 8GB",
+  memory: "16GB DDR5",
+  storage: "512GB NVMe SSD",
+
+  operatingSystems: [
+    "Windows",
+    "Linux Mint"
+  ]
+};
+
+// --------------------------------------------------
+// 7. ONLINE PRESENCE
+// --------------------------------------------------
+
+const SOCIALS = {
+  github: "Harsh-Codes-hub",
+  instagram: "harsh_gajrani23",
+  creativeStudio: "@wearefabulists",
+  linkedin: "Harsh-Gajrani",
+  twitter: "HarshCodeshub"
+};
+
+// --------------------------------------------------
+// 8. LONG-TERM OBJECTIVES
+// --------------------------------------------------
+
+const OBJECTIVES = {
+  career: [
+    "Become a Skilled Full-Stack Developer",
+    "Build Production-Ready Applications",
+    "Develop Independent Games",
+    "Establish a Creative Studio"
+  ],
+
+  personalGrowth: [
+    "Master Programming Fundamentals",
+    "Improve Artistic Understanding",
+    "Learn Color Theory & Composition",
+    "Improve Storytelling",
+    "Build Strength & Endurance"
+  ]
+};
+
+// --------------------------------------------------
+// 9. CURRENT STATUS
+// --------------------------------------------------
+
+export default {
+  PROFILE,
+  TECH_STACK,
+  journey: new DeveloperJourney(),
+  PROJECTS,
+  creative: new CreativeVentures(),
+  GAME_DEVELOPMENT,
+  WORKSTATION,
+  SOCIALS,
+  OBJECTIVES
+};
+
+```bash
+# TERMINAL OUTPUT
+# --------------------------------------------
+
+$ frag --status
+
+> Identity: Developer / Creator
+> Primary Focus: Full-Stack Development
+> Secondary Focus: Indie Game Development
+> Creative Studio: Rift of Fables
+> Environment: Windows / Linux
+> Current Mission: Learn -> Build -> Create
+> Perfection: Not Required
+> Consistency: Required
+
+[||||||||||||||||||||] 100%
+
+> Status: WORK IN PROGRESS
+> Loading Next Chapter...
+
+$ _
+```
