@@ -23,7 +23,6 @@ const GitCard = ({ image, name, description, stack, repo, demo }) => {
 
 const GithubWindow = () => {
   return (
-    <div>
       <MacWindow title={"Github"}>
         <div className="cards">
          {
@@ -31,7 +30,6 @@ const GithubWindow = () => {
          }
         </div>
       </MacWindow>
-    </div>
   );
 };
 
