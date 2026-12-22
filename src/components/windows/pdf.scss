@@ -1,0 +1,10 @@
+.pdf-window {
+  height: 100%;
+  overflow: auto;
+  
+  iFrame {
+    border: none;
+    height: 100%;
+    width: 100%;
+  }
+}

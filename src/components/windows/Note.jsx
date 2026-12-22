@@ -1,7 +1,8 @@
 import { useState, useEffect } from "react";
 import MacWindow from "./MacWindow";
-import Markdown from "react-markdown";
-import "./note.scss"
+import SyntaxHighlighter from "react-syntax-highlighter";
+import { atomOneDark } from "react-syntax-highlighter/dist/esm/styles/hljs";
+import "./note.scss";
 
 const Note = () => {
   const [markdown, setMarkdown] = useState(null);
@@ -15,7 +16,13 @@ const Note = () => {
   return (
     <MacWindow title={"Note"}>
       <div className="note-window">
-        {markdown ? <Markdown>{markdown}</Markdown> : <p>loading</p>}
+        {markdown ? (
+          <SyntaxHighlighter language="typescript" style={atomOneDark}>
+            {markdown}
+          </SyntaxHighlighter>
+        ) : (
+          <p>loading</p>
+        )}
       </div>
     </MacWindow>
   );
