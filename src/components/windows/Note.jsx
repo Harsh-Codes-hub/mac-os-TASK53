@@ -14,7 +14,7 @@ const Note = () => {
   }, []);
 
   return (
-    <MacWindow title={"Note"}>
+    <MacWindow title={"Note"} height="50vh">
       <div className="note-window">
         {markdown ? (
           <SyntaxHighlighter language="typescript" style={atomOneDark}>

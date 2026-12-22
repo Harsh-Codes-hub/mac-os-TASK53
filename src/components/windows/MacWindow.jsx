@@ -1,14 +1,16 @@
 import { Rnd } from "react-rnd";
 import "./window.scss";
 
-const MacWindow = ({children, title}) => {
+const MacWindow = ({ children, title, height = "40vh", width = "40vw" }) => {
   return (
-    <Rnd default={{
-      width: "40vw",
-      height: "40vh",
-      x: "300",
-      y: "100",
-    }}>
+    <Rnd
+      default={{
+        width: width,
+        height: height,
+        x: "300",
+        y: "100",
+      }}
+    >
       <article className="window">
         <div className="nav">
           <div className="dots">
@@ -16,11 +18,11 @@ const MacWindow = ({children, title}) => {
             <div className="dot yellow"></div>
             <div className="dot green"></div>
           </div>
-          <div className="title"><p>{title}</p></div>
+          <div className="title">
+            <p>{title}</p>
+          </div>
         </div>
-        <div className="main-content">
-          {children}
-        </div>
+        <div className="main-content">{children}</div>
       </article>
     </Rnd>
   );

@@ -3,9 +3,9 @@ import "./pdf.scss"
 
 const PdfWindow = () => {
   return (
-    <MacWindow title={"PDF"}>
+    <MacWindow title={"PDF"} width="30vw" height="50vh">
       <div className="pdf-window">
-        <iframe src="/pdf.pdf"></iframe>
+        <embed src="/pdf.pdf"></embed>
       </div>
     </MacWindow>
   )
