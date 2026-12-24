@@ -44,11 +44,10 @@
   background-color: #111111;
 }
 
-.notion,
-.claude,
-.youtube,
-.instagram,
-.folder,
+.calender,
+.pdf,
+.links,
+.mail,
 .sticky-note {
   background-color: #f1f1f1;
 }
@@ -61,15 +60,11 @@
   color: #f1f1f1;
 }
 
-.notion {
+.calender {
   color: #111111;
 }
 
-.claude {
-  color: #d87756;
-}
-
-.youtube {
+.pdf {
   color: #f81c1c;
 }
 
@@ -77,12 +72,12 @@
   color: green;
 }
 
-.instagram i {
+.links i {
   color: transparent;
   background: linear-gradient(to bottom, rgb(255, 0, 242), rgb(255, 145, 0));
   background-clip: text;
 }
-.folder i {
+.mail i {
   color: transparent;
   background: linear-gradient(to bottom, rgb(37, 204, 255), rgb(0, 153, 255));
   background-clip: text;
