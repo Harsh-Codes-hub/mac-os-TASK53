@@ -1,0 +1,51 @@
+.console-window {
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+
+  background: #050805;
+  color: #39ff72;
+
+  font-family: "JetBrains Mono", monospace;
+  padding-bottom: 5rem;
+
+  .root {
+    height: 100%;
+    width: 100%;
+
+    background: #050805 !important;
+    color: #39ff72 !important;
+
+    border: none !important;
+    border-radius: 0;
+
+    box-shadow: none !important;
+
+    font-size: 12px;
+
+    text-shadow: 0 0 5px rgba(57, 255, 114, 0.25);
+    padding-bottom: 5rem;
+  }
+
+  .content {
+    background: #050805 !important;
+  }
+
+  .prompt {
+    color: #39ff72 !important;
+  }
+
+  .inputArea {
+    color: #39ff72 !important;
+    caret-color: #39ff72;
+    font-family: inherit;
+  }
+
+  .input {
+    background: transparent !important;
+  }
+
+  .inputText {
+    color: #39ff72 !important;
+  }
+}
