@@ -27,8 +27,7 @@ const Desktop = () => {
       )}
       {windowsState.note && <NoteWindow setWindowsState={setWindowsState} />}
       {windowsState.pdf && <PdfWindow setWindowsState={setWindowsState} />}
-      <LinksWindow setWindowsState={setWindowsState}/>
-      {/* {windowsState.links && <LinksWindow setWindowsState={setWindowsState} />} */}
+      {windowsState.links && <LinksWindow setWindowsState={setWindowsState} />}
       {windowsState.spotify && (
         <SpotifyWindow setWindowsState={setWindowsState} />
       )}
