@@ -40,7 +40,7 @@
 
 .github,
 .spotify,
-.terminal {
+.console {
   background-color: #111111;
 }
 
@@ -48,11 +48,11 @@
 .pdf,
 .links,
 .mail,
-.sticky-note {
+.note {
   background-color: #f1f1f1;
 }
 
-.sticky-note {
+.note {
   background: linear-gradient(to bottom, rgb(248, 192, 87), rgb(192, 196, 3));
 }
 
@@ -83,7 +83,7 @@
   background-clip: text;
 }
 
-.sticky-note i,
-.terminal i {
+.note i,
+.console i {
   color: #f1f1f1;
 }

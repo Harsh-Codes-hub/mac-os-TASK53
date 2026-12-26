@@ -4,7 +4,7 @@ import SyntaxHighlighter from "react-syntax-highlighter";
 import { atomOneDark } from "react-syntax-highlighter/dist/esm/styles/hljs";
 import "./note.scss";
 
-const Note = () => {
+const NoteWindow = ({setWindowsState}) => {
   const [markdown, setMarkdown] = useState(null);
 
   useEffect(() => {
@@ -14,7 +14,7 @@ const Note = () => {
   }, []);
 
   return (
-    <MacWindow title={"Note"} height="50vh">
+    <MacWindow title={"Note"} height="50vh" windowName={"note"} setWindowsState={setWindowsState}>
       <div className="note-window">
         {markdown ? (
           <SyntaxHighlighter language="typescript" style={atomOneDark}>
@@ -28,4 +28,4 @@ const Note = () => {
   );
 };
 
-export default Note;
+export default NoteWindow;

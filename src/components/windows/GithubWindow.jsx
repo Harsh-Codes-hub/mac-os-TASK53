@@ -11,25 +11,37 @@ const GitCard = ({ image, name, description, stack, repo, demo }) => {
       <h3>{name}</h3>
       <p className="description">{description}</p>
       <div className="stack">
-        {stack.map((e) => <p className="stackItem">{e}</p>)}
+        {stack.map((e) => (
+          <p className="stackItem" key={`${e}-tag]`}>
+            {e}
+          </p>
+        ))}
       </div>
       <div className="urls">
-        <a href={repo} target="_blank">Repository</a>
-        <a href={demo} target="_blank">Demo</a>
+        <a href={repo} target="_blank">
+          Repository
+        </a>
+        <a href={demo} target="_blank">
+          Demo
+        </a>
       </div>
     </article>
   );
 };
 
-const GithubWindow = () => {
+const GithubWindow = ({ setWindowsState}) => {
   return (
-      <MacWindow title={"Github"}>
-        <div className="cards">
-         {
-          githubData.map((git) => <GitCard key={`RepoID-${git.id}`} {...git}/>)
-         }
-        </div>
-      </MacWindow>
+    <MacWindow
+      title={"Github"}
+      setWindowsState={setWindowsState}
+      windowName={"github"}
+    >
+      <div className="cards">
+        {githubData.map((git) => (
+          <GitCard key={`RepoID-${git.id}ID`} {...git} />
+        ))}
+      </div>
+    </MacWindow>
   );
 };
 

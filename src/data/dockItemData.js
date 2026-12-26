@@ -6,7 +6,7 @@ export const dockItemData = [
   },
   {
     id: 2,
-    iconName: "sticky-note",
+    iconName: "note",
     iconClass: "ri-sticky-note-fill",
   },
   {
@@ -36,7 +36,7 @@ export const dockItemData = [
   },
   {
     id: 8,
-    iconName: "terminal",
+    iconName: "console",
     iconClass: "ri-terminal-line",
   },
 ];

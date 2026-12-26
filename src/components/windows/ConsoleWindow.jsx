@@ -59,9 +59,9 @@ const commands = {
   },
 }
 
-const ConsoleWindow = () => {
+const ConsoleWindow = ({setWindowsState}) => {
   return (
-    <MacWindow title="Console" height="45vh">
+    <MacWindow title="Console" height="45vh" setWindowsState={setWindowsState} windowName={"console"}>
       <div className="console-window">
         <Terminal
           commands={commands}
