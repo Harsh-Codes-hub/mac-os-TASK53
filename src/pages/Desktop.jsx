@@ -5,6 +5,7 @@ import Nav from "../components/Nav";
 import GithubWindow from "../components/windows/GithubWindow";
 import NoteWindow from "../components/windows/NoteWindow";
 import PdfWindow from "../components/windows/PdfWindow";
+import LinksWindow from "../components/windows/LinksWindow";
 import SpotifyWindow from "../components/windows/SpotifyWindow";
 import ConsoleWindow from "../components/windows/ConsoleWindow";
 
@@ -14,6 +15,7 @@ const Desktop = () => {
     note: false,
     pdf: false,
     spotify: false,
+    links: false,
     console: false,
   });
   return (
@@ -25,6 +27,8 @@ const Desktop = () => {
       )}
       {windowsState.note && <NoteWindow setWindowsState={setWindowsState} />}
       {windowsState.pdf && <PdfWindow setWindowsState={setWindowsState} />}
+      <LinksWindow setWindowsState={setWindowsState}/>
+      {/* {windowsState.links && <LinksWindow setWindowsState={setWindowsState} />} */}
       {windowsState.spotify && (
         <SpotifyWindow setWindowsState={setWindowsState} />
       )}

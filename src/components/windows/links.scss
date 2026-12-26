@@ -1,0 +1,68 @@
+.links-window {
+  height: 100%;
+  width: 100%;
+  overflow: auto;
+
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  flex-direction: column;
+  gap: 3rem;
+
+  .linkTitle {
+    font-size: 3rem;
+    padding-top: 2rem;
+  }
+
+  .link-box {
+    display: flex;
+    gap: 2rem;
+
+    .linkItem {
+      font-size: 9rem;
+      aspect-ratio: 1/1;
+      height: 10rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 1.8rem;
+      background-color: white;
+    }
+
+    a {
+      text-decoration: none;
+    }
+  }
+
+  .githubLink {
+    color: black;
+  }
+
+  .instagramLink {
+    i {
+      color: transparent;
+
+      background: radial-gradient(
+        circle at 30% 107%,
+        #ffdc80 0%,
+        #fcaf45 15%,
+        #f77737 30%,
+        #f56040 40%,
+        #fd1d1d 50%,
+        #e1306c 60%,
+        #c13584 70%,
+        #833ab4 80%,
+        #5851db 90%,
+        #405de6 100%
+      );
+      background-clip: text;
+    }
+  }
+  .steamLink {
+    i {
+      color: transparent;
+      background: linear-gradient(180deg, #081a34, #091B47, #133A6D, #1275a8);
+      background-clip: text;
+    }
+  }
+}
