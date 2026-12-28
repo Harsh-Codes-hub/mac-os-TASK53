@@ -8,6 +8,7 @@ import PdfWindow from "../components/windows/PdfWindow";
 import LinksWindow from "../components/windows/LinksWindow";
 import SpotifyWindow from "../components/windows/SpotifyWindow";
 import ConsoleWindow from "../components/windows/ConsoleWindow";
+import CalenderWindow from "../components/windows/CalenderWindow";
 
 const Desktop = () => {
   const [windowsState, setWindowsState] = useState({
@@ -16,6 +17,7 @@ const Desktop = () => {
     pdf: false,
     spotify: false,
     links: false,
+    calender: false,
     console: false,
   });
   return (
@@ -33,6 +35,9 @@ const Desktop = () => {
       )}
       {windowsState.console && (
         <ConsoleWindow setWindowsState={setWindowsState} />
+      )}
+      {windowsState.calender && (
+        <CalenderWindow setWindowsState={setWindowsState} />
       )}
     </main>
   );

@@ -22,7 +22,8 @@ const LinksWindow = ({ setWindowsState }) => {
       windowName={"links"}
     >
       <div className="links-window">
-        <h3 className="linkTitle">Here are my Social Links...</h3>
+        <h3 className="linkTitle">Way to Me</h3>
+        <h5 className="linkSubTitle">Some ways to connect with me...</h5>
         <div className="link-box">
           {linksData.map((e) => (
             <LinkTag key={`LinkID-${e.id}`} {...e} />

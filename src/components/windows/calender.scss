@@ -1,0 +1,131 @@
+.calender-window {
+  height: 100%;
+  width: 100%;
+
+  overflow: auto;
+
+  padding-block: 1rem;
+  padding-inline: 2rem;
+  padding-bottom: 5rem;
+
+  .center {
+    width: fit-content;
+    margin-inline: auto;
+  }
+
+  .calenderTitle {
+    font-size: 3rem;
+    font-weight: 500;
+    margin-bottom: 6px;
+  }
+
+  .calenderSubTitle {
+    font-size: 1rem;
+    font-weight: 300;
+    opacity: 0.75;
+  }
+
+  .milestone-container {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+
+    margin-top: 2rem;
+
+    .filter-bar {
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 8px;
+    }
+
+    .calenderCards {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 1rem;
+    }
+  }
+
+  .cal-filter-btn {
+    font-size: 1.2rem;
+    text-transform: lowercase;
+    padding: 5px 10px;
+    background: linear-gradient(120deg, #81797938, rgb(26, 23, 23));
+    border-radius: 2rem;
+    border: 1px solid #8a7e7e38;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .calCard {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly !important;
+    gap: 8px;
+    flex-grow: 1;
+    flex-basis: 22rem;
+    max-width: 28rem;
+    justify-content: center;
+    background: linear-gradient(220deg, #464343b6, #1b1a1a7c 50%);
+    padding: 1rem;
+    border-radius: 8px;
+
+    .calCardHeader {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 8px;
+      font-size: 1.2rem;
+
+      i {
+        font-size: 1.5rem;
+        font-weight: 100;
+      }
+
+      .check {
+        color: #0cb90c;
+        opacity: 1;
+      }
+
+      .uncheck {
+        color: #dee2de;
+        opacity: .75;
+      }
+    }
+
+    .milestoneTitle {
+      font-size: 1.5rem;
+      white-space: nowrap;
+    }
+
+    .milestoneTag {
+      width: fit-content;
+      padding: 5px 10px;
+      border-radius: 20px;
+      background-color: #353030c9;
+      color: #ffffffc5;
+      font-weight: 500;
+      margin-bottom: 8px;
+    }
+
+    .completed {
+      background-color: #062712;
+      color: #16c737;
+    }
+
+    .planned {
+      background-color: #411c08c4;
+      color: #ff4400;
+    }
+
+    .milestoneDesc {
+      font-size: 1rem;
+      opacity: 0.8;
+      font-weight: 400;
+      letter-spacing: 1px;
+      word-spacing: 4px;
+    }
+  }
+}
