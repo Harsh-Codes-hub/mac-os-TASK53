@@ -9,6 +9,7 @@ import LinksWindow from "../components/windows/LinksWindow";
 import SpotifyWindow from "../components/windows/SpotifyWindow";
 import ConsoleWindow from "../components/windows/ConsoleWindow";
 import CalenderWindow from "../components/windows/CalenderWindow";
+import MailWindow from "../components/windows/MailWindow";
 
 const Desktop = () => {
   const [windowsState, setWindowsState] = useState({
@@ -17,6 +18,7 @@ const Desktop = () => {
     pdf: false,
     spotify: false,
     links: false,
+    mail: false,
     calender: false,
     console: false,
   });
@@ -39,6 +41,7 @@ const Desktop = () => {
       {windowsState.calender && (
         <CalenderWindow setWindowsState={setWindowsState} />
       )}
+      {windowsState.mail && <MailWindow setWindowsState={setWindowsState} />}
     </main>
   );
 };

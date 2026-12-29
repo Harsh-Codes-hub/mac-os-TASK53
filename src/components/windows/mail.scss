@@ -1,0 +1,102 @@
+.mail-window {
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+
+  padding-inline: 1.25rem;
+  padding-block: 1rem;
+  padding-bottom: 5rem;
+
+  .mailTitle {
+    margin-inline-start: 4rem;
+    font-size: 2rem;
+    font-weight: 400;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: fit-content;
+    gap: 1rem;
+    margin-bottom: 2rem;
+    span {
+      font-size: 1rem;
+      padding: 4px 8px;
+      background-color: rgb(49, 45, 45);
+      border-radius: 10px;
+    }
+  }
+
+  .mailHeader {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    justify-content: flex-start;
+
+    .mailHeaderLeft {
+      .mailAvatar {
+        border-radius: 50%;
+        outline: none;
+        aspect-ratio: 1/1;
+        height: 3rem;
+        box-shadow: 1px 1px 10px 1px #424141bb;
+      }
+    }
+
+    .mailHeaderRight {
+      width: 100%;
+      display: flex;
+      align-items: flex-start;
+      gap: 1rem;
+
+      .senderEmail {
+        font-weight: 300;
+        opacity: 0.75;
+      }
+
+      .mailDate {
+        font-weight: 300;
+        width: fit-content;
+        margin-inline-start: auto;
+        opacity: 0.75;
+      }
+    }
+    .mailDetail {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 4px;
+
+      .senderName {
+        font-size: 1rem;
+        font-weight: 400;
+      }
+
+      .mailReceiver {
+        font-size: 0.8rem;
+        font-weight: 400;
+        opacity: 0.75;
+      }
+    }
+  }
+  .mailBody {
+    padding-block: 1rem;
+    padding-inline: 4rem;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+
+    p {
+      word-spacing: 4px;
+      letter-spacing: 1px;
+    }
+
+    ul {
+      padding-left: 1em;
+    }
+
+    .para {
+      margin-block-start: 10px;
+      margin-block-end: 8px;
+    }
+  }
+}
